@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenZ Sample Plugin</string>
+    <string name="plugin_name">Sample Plugin</string>
+    <string name="plugin_description">Counts entries under a path and opens the first file</string>
+</resources>

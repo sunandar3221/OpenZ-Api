@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="false"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.DeviceDefault">
+
+        <!--
+          A plugin APK needs no launcher activity: OpenZ finds this service by the
+          org.openz.plugin.BIND action. The api meta-data is mandatory.
+        -->
+        <service
+            android:name=".SamplePluginService"
+            android:exported="true"
+            android:label="@string/plugin_name">
+            <intent-filter>
+                <action android:name="org.openz.plugin.BIND" />
+            </intent-filter>
+            <meta-data
+                android:name="org.openz.plugin.api"
+                android:value="1" />
+            <meta-data
+                android:name="org.openz.plugin.description"
+                android:value="@string/plugin_description" />
+        </service>
+    </application>
+</manifest>
